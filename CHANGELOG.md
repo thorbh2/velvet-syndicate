@@ -1,3 +1,4 @@
 # Changelog
 
 - 2023-10-16: optimize tokenURI loop
+- 2023-10-16: add initial project scaffold
