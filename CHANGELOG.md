@@ -5,3 +5,4 @@
 - 2023-10-18: fix nonce handling in mint
 - 2023-10-18: style landing page
 - 2023-10-21: reduce contract size
+- 2023-10-21: add security notes
