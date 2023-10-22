@@ -7,3 +7,4 @@
 - 2023-10-21: reduce contract size
 - 2023-10-21: add security notes
 - 2023-10-21: add security notes
+- 2023-10-22: improve error handling in deploy script
