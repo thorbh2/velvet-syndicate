@@ -8,3 +8,4 @@
 - 2023-10-21: add security notes
 - 2023-10-21: add security notes
 - 2023-10-22: improve error handling in deploy script
+- 2023-10-22: refactor contract for gas efficiency
