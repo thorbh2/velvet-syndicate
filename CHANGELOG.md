@@ -11,3 +11,4 @@
 - 2023-10-22: refactor contract for gas efficiency
 - 2023-10-22: add CI workflow
 - 2023-12-09: add CI workflow
+- 2023-12-09: add events for tracking
